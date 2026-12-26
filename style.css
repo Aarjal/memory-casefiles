@@ -13,25 +13,47 @@ body{
     padding:0;
     background: var(--background);
     color: var(--papers);
+    font-family: Georgia, serif;
 }
 
 header{
     align-items:center;
     text-align:center;
     display:grid;
+    color: var(--brass);
+    letter-spacing: 2px;
 
 }
 header h1{
     font-size: 3rem;
     margin:0.5rem;
     padding:0;
+    
+}
+header p{
+    color: var(--text);
+    font-size: 0.9rem;  
+}
+header p#progress{
+    color: var(--accent);
+    font-weight: bolder;
+    font-size: 1.2rem;
 }
 
 section#desk{
     width: 90%;
     max-width: 1000px;
     min-height: 500px;
-    background: var(--wood);
+    background: repeating-linear-gradient(
+    90deg,
+    #38261d,
+    #493126 3px,
+    #38261d 6px,
+    #402b20 12px
+    );
+    border: 5px solid #241810;
+    box-shadow: 0 8px 20px #000;
+    overflow: hidden;
     border-radius:10px;
     margin: 2rem auto;
     position:relative;
@@ -39,7 +61,7 @@ section#desk{
 
 .desk-items{
     position:absolute;
-    font-size: 3rem;
+    font-size: 5rem;
     background:transparent;
     border:none;
     cursor:pointer;
@@ -55,31 +77,72 @@ section#desk{
 
 #photograph{    
     top: 20%;
-    left: 20%;
+    left: 10%;
+    background: #978970;
+    padding: 10px 10px 10px;
+    box-shadow: 3px 4px 6px #211710;
+    rotate: -8deg;
+    
+    
 
 }
 #envelope{
-    top:20%;
-    left: 80%;
+    top:10%;
+    left: 70%;
+    rotate: 5deg;
+    background: #8c3c81;
+    padding: 10px 10px 10px;
+    box-shadow: 3px 4px 6px #211710;
 }
 #pocket-watch{
-    top: 20%;
+    top: 40%;
     left:50%;
+    rotate: -65deg;
+    background: #292621;
+    padding: 10px 10px 10px;
+    box-shadow: 3px 4px 6px #211710;
 }
 #case-folder{
-    top:80%;
+    top:70%;
     left:20%;
+    rotate: 10deg;
+    background: #684c1a;
+    padding: 10px 10px 10px;
+    box-shadow: 3px 4px 6px #211710;
 }
 #ticket{
-    top:80%;
-    left:80%;
+    top:70%;
+    left:70%;
+    rotate: -30deg;
+    background: #e7e5e3;
+    padding: 10px 10px 10px;
+    box-shadow: 3px 4px 6px #211710;
 }
 #magnifying-glass{
-    top: 50%;
-    left:50%;
+    top:0;
+    left:0;
     position:absolute;
-    font-size: 3rem;
+    font-size: 6rem;
     cursor:pointer;
     transition: transform 0.2s ease;
     
+}
+#memory-panel
+{   
+    position:fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: var(--papers);
+    color: var(--background);
+    width: 300px;
+    max-width: 80%;
+    padding:  1rem;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+    z-index: 10;
+    border: 2px solid var(--brass);
+    border-top: 8px solid var(--accent);
+    line-height: 1.6;
+
 }
