@@ -1,0 +1,85 @@
+:root {
+    --background: #141210;
+    --wood: #38261d;
+    --papers: #D8C39F;
+    --text: #EDE6D9;
+    --brass: #B89B5E;
+    --accent: #8B302C;
+
+}
+
+body{
+    margin:0;
+    padding:0;
+    background: var(--background);
+    color: var(--papers);
+}
+
+header{
+    align-items:center;
+    text-align:center;
+    display:grid;
+
+}
+header h1{
+    font-size: 3rem;
+    margin:0.5rem;
+    padding:0;
+}
+
+section#desk{
+    width: 90%;
+    max-width: 1000px;
+    min-height: 500px;
+    background: var(--wood);
+    border-radius:10px;
+    margin: 2rem auto;
+    position:relative;
+}
+
+.desk-items{
+    position:absolute;
+    font-size: 3rem;
+    background:transparent;
+    border:none;
+    cursor:pointer;
+    transition: transform 0.2s ease;
+    
+    
+}
+.desk-items:hover{
+    transform: scale(1.2);
+    
+    
+}
+
+#photograph{    
+    top: 20%;
+    left: 20%;
+
+}
+#envelope{
+    top:20%;
+    left: 80%;
+}
+#pocket-watch{
+    top: 20%;
+    left:50%;
+}
+#case-folder{
+    top:80%;
+    left:20%;
+}
+#ticket{
+    top:80%;
+    left:80%;
+}
+#magnifying-glass{
+    top: 50%;
+    left:50%;
+    position:absolute;
+    font-size: 3rem;
+    cursor:pointer;
+    transition: transform 0.2s ease;
+    
+}
